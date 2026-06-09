@@ -1,0 +1,5 @@
+FOR THE EXPERIMENTS ROOT LOCUS, POLAR PLOT AND 15- CONTROLLABLE,OBESERVABLE,JORDAN CANONICAL exp labelled in the experiments list in the GitHub first you need to run the function program and then in the main program you need to paste the path of the function program and paste its name correctly (depends on how you save it)
+The function programs are named as below for the corresponding experiments
+1. ROOT LOCUS(Main program)- root1(Function program)
+2. POLAR PLOT(Main program)- spolarplot(Function program)
+3. 15- CONTROLLABLE,OBESERVABLE,JORDAN CANONICAL (Main program)- pf_residue (Function Program)

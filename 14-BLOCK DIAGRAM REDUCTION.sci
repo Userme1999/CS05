@@ -1,0 +1,18 @@
+clc; 
+s=poly(0,'s'); 
+n1=[1]; 
+d1=[s^2]; 
+h1=syslin('c',n1/d1); 
+n2=[50]; 
+d2=[s+1]; 
+h2=syslin('c',n2/d2); 
+h3=[s]; 
+h4=[2];  
+n5=[2]; 
+d5=[s]; 
+h5=syslin('c',n5/d5);
+h6=h3+h4;
+h7=h1/.h5;
+h8=h6*h7;
+h9=h1*h8;
+disp(h9,"Reduced transfer function T(s)="); 
